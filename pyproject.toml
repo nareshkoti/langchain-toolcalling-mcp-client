@@ -1,0 +1,27 @@
+[project]
+name = "langchain-toolcalling-mcp-client"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Naresh K E", email = "kotinaresh03@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastmcp>=4.2.10",
+    "langchain>=1.7.0",
+    "langchain-groq>=1.2.1",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+langchain-toolcalling-mcp-client = "langchain_toolcalling_mcp_client:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "yapf>=0.43.0",
+]
